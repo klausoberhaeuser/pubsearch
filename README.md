@@ -51,7 +51,21 @@ First clone this repository by running the following code in the terminal
 git clone https://github.com/klausoberhaeuser/pubsearch
 ```
 ## Set Up Python Environment
-- create environment
+Create a virtual environment in which all packages and dependencies will be installed. Run in a powershell terminal:
+```
+python -m venv --prompt pubsearch-env .venv
+```
+And then run in a cmd terminal:
+```
+.venv\Scripts\activate.bat
+```
+
+Now we will install the packages
+```
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
 - add needed packages
 
 
