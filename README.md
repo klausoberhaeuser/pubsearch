@@ -15,8 +15,30 @@ Navigate to https://www.python.org/ and download the latest python install manag
 Now open a terminal by typing `cmd` into the windows search and type `python --version`. If it says Python 3.XX.XX you can proceed.
 
 ## Install Git
-- git repostory set up + guide
+Navigate to https://git-scm.com/ and download the latest version and execute the .exe and follow the Setup 
+- accept the license terms
+- select a destination or click next (it will be installed in the default direction C:\Program Files\Git)
+- select the default components
+- choose if you want to create Start menu shortcut
+- select **Use Visual Studio Code as Git's default editor**
+- select override default branch with `main`
+- select the default (middle) option
+- select Use bundle OpenSSH
+- select Use the OpenSSL library
+- select Checkout Windows-style when using Windows and Checkout as-is when using Unix
+- select the default terminal MinTTY
+- select fast-forward only
+- select Git Credential Manager
+- select Enable file system caching
+- press install
+
+
+- guide
 ## Install VS Code
+Go to https://code.visualstudio.com/ and download the installer and start it.
+- accept License Agreement
+- select destination location or keep the default
+- TBD
 - vs studio set up
 ## Set Up Python Environment
 - create environment
