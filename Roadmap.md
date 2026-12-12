@@ -1,3 +1,4 @@
+Move this to the Wiki
 # Find solutions for different problems separately
 - check Arxiv publications (✅ alpha)
 - find publiccation of specfic person (✅ alpha)
