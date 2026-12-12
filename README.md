@@ -38,7 +38,17 @@ Navigate to https://git-scm.com/ and download the latest version and execute the
 Go to https://code.visualstudio.com/ and download the installer and start it.
 - accept License Agreement
 - select destination location or keep the default
-- TBD
+- choose if you want to create Start menu shortcut
+- select Create a desktop icon, Register code as an editor for supported files and Add to PATH
+- click install
+
+Create a folder in which you will run the code and open the folder in VS Code. Click on Extension in the left bar and search for python. Install the python extension by Microsoft. Now run a quick test, create a file named test.py and copy:
+```
+print("hello world") 
+```
+In the top right corner of the files window is a triangular button which runs the code without using the terminal and you should see the output "hello world". In this terminal type ``git --version ``, you should see something similar to git version 2.56.1.windows.1. Note you might have to restart VS Code to access git via the terminal. 
+
+
 - vs studio set up
 ## Set Up Python Environment
 - create environment
