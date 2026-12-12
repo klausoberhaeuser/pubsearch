@@ -6,9 +6,21 @@ The code uses the API of the database openalex.org to search for the collection 
 
 # Getting Started (TBD)
 ## Install Python
-Navigate to https://www.python.org/ and download the latest python install manager. Open the downloaded file, this will start the manager inside the windows terminal. It will ask to change Windows behaviuor about path names longer than 260 characters accept by typing `y`. Next it will ask the install to PATH, accept by typing `y`. Install latest CPython by typing `Y`. Deny view online help with `N`. Now open a terminal by typing `cmd` into the windows search and type `python --version`. If it says Python 3.XX.XX you can proceed.
+Navigate to https://www.python.org/ and download the latest python install manager. Open the downloaded file, this will start the manager inside the windows terminal. 
+- Allow path names longer than 260 characters by typing `y`
+- Install to PATH typing `y`
+- Install latest CPython by typing `Y`
+- Deny view online help with `N`
 
-- add needed packages
-- vs studio set up
+Now open a terminal by typing `cmd` into the windows search and type `python --version`. If it says Python 3.XX.XX you can proceed.
+
+## Install Git
 - git repostory set up + guide
+## Install VS Code
+- vs studio set up
+## Set Up Python Environment
 - create environment
+- add needed packages
+
+
+
