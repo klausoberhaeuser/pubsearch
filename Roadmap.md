@@ -1,4 +1,7 @@
 Move this to the Wiki
+# Convert the notebook into .py only
+- arxiv_checker ✅
+- find pubs of person
 # Find solutions for different problems separately
 - check Arxiv publications (✅ alpha)
 - find publiccation of specfic person (✅ alpha)
