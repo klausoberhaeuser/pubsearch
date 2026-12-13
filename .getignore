@@ -12,3 +12,9 @@ __pycache__/
 # Operating system files
 .DS_Store
 Thumbs.db
+# Microsoft Excel files
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.csv

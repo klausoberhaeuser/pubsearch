@@ -1,1 +1,11 @@
-
+{
+    "Albert Einstein": {
+        "institute": "Institute of Physics",
+        "aliases": ["A. Einstein"],
+        "ORCID": "0000-000X-XXXX-XXXX"
+    },
+    "Marie Curie": {
+        "institute": "Institute of Chemistry",
+        "aliases": ["M. Curie"]
+    }
+}

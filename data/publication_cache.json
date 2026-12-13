@@ -1,0 +1,10 @@
+{
+    "publications": {
+        "10.1038/example-doi": {
+            "openalex_id": "W123456789",
+            "title": "Example publication",
+            "publication_year": 2025,
+            "last_checked": "2026-12-13"
+        }
+    }
+}

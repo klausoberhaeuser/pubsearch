@@ -1,0 +1,1 @@
+The Notebook Openalex_query.ipnyb has multiple versions of the same structural function and is not very well documented. It is not recommended to run this code on your own.
