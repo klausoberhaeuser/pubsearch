@@ -85,7 +85,7 @@ The environment is now ready to use.
 
 **Important:** Always activate the virtual environment before running the project or installing additional packages.
 
-## 6. Updating the repository
+## 4. Updating the repository
 
 To obtain the latest version of Pubsearch, navigate to the project directory and execute:
 
