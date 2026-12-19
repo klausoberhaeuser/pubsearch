@@ -1,16 +1,22 @@
-Move this to the Wiki
-# Convert the notebook into .py only
-- arxiv_checker ✅
-- find pubs of person
-# Find solutions for different problems separately
-- check Arxiv publications (✅ alpha)
-- find publiccation of specfic person (✅ alpha)
-- find data statement behind pay wall
-- add other sources and compare
+# Roadmap
+Here future features, in progress task and finished tasks will be documented
 
-# Combine the functions together
-- add PIs to a dictionary (json), search function (from difflib import get_close_matches), ORCHID, aliases
-- store publication in json
-- json to excel convertion
-- full run vs selective run
-# Graphical User Interface (GUI)
+## Planned 
+
+- [ ] arxiv crawler
+- [ ] data statement finder
+- [ ] json to excel conversion
+- [ ] GUI
+- [ ] search function (from difflib import get_close_matches), ORCHID, aliases
+- [ ] full run vs selective run
+- [ ] fail safes
+- [ ] add sources and compare
+## In Progress
+- [ ] convert person pubsearch into .py
+- [ ] PIs to json
+- [ ] json pub cache
+- [ ] cache openalex collections to json
+## Finished
+- [x] arxiv_checker alpha version
+- [x] installation guide
+- [x] input->ouput alpha version
