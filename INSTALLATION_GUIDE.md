@@ -1,3 +1,4 @@
+# Installations
 The following instructions currently describe the installation process for Windows.
 
 ## 1. Install Python
