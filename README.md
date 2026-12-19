@@ -27,98 +27,15 @@ The cost depends on the type of API request. For example, a search request costs
 See the [OpenAlex authentication documentation](https://help.openalex.org/api/authentication/) for details.
 
 # Getting Started (WIP)
+## 1. Installation
+For a detailed installation guide please read [INSTALLATION_GUIDE](INSTALLATION_GUIDE.md). 
 
-The following instructions currently describe the installation process for Windows.
+- Install Python
+- Install Git
+- Install Visual Studio Code
 
-## 1. Install Python
 
-Navigate to https://www.python.org/ and download the latest Python Install Manager.
-
-Open the downloaded installer. This will start the installation manager in the Windows terminal.
-
-Follow the instructions:
-
-- Allow path names longer than 260 characters by typing `y`.
-- Install Python to PATH by typing `y`.
-- Install the latest CPython version by typing `Y`.
-- Decline viewing the online help by typing `N`.
-
-Open a terminal by typing `cmd` into the Windows search bar and execute:
-
-```cmd
-python --version
-```
-
-If the terminal returns a Python version (e.g. `Python 3.14.x`), the installation was successful.
-
-**Note:** The project should be tested with the Python versions specified in this README.
-
-## 2. Install Git
-
-Navigate to https://git-scm.com/ and download the latest version of Git for Windows.
-
-Execute the downloaded installer and follow these recommendations:
-
-- Accept the license terms.
-- Select a destination or use the default location (`C:\Program Files\Git`).
-- Select the default components.
-- Choose whether to create a Start Menu shortcut.
-- Select **Use Visual Studio Code as Git's default editor**.
-- Select **Override the default branch name for new repositories** and enter `main`.
-- Select the default option for adjusting your PATH environment.
-- Select **Use bundled OpenSSH**.
-- Select **Use the OpenSSL library**.
-- Select **Checkout Windows-style, commit Unix-style line endings**.
-- Select **Use MinTTY** as the default terminal.
-- Select **Fast-forward or merge** (fast-forward only).
-- Select **Git Credential Manager**.
-- Enable file system caching.
-- Proceed with the installation.
-
-## 3. Install Visual Studio Code
-
-Navigate to https://code.visualstudio.com/ and download the installer.
-
-Execute the installer:
-
-- Accept the license agreement.
-- Select a destination or use the default location.
-- Choose whether to create a Start Menu shortcut.
-- Select the following additional tasks:
-  - Create a desktop icon (optional).
-  - Register Code as an editor for supported file types.
-  - Add to PATH.
-- Complete the installation.
-
-Open VS Code and install the official **Python extension by Microsoft**:
-
-1. Open the Extensions tab in the left sidebar.
-2. Search for `Python`.
-3. Install the extension published by Microsoft.
-
-To verify that Python works, create a file called `test.py` containing:
-
-```python
-print("Hello World")
-```
-
-Click the triangular Run button in the upper-right corner of the editor. You should see `Hello World` in the output terminal.
-
-To verify the Git installation, execute the following command in the VS Code terminal:
-
-```bash
-git --version
-```
-
-You should see something similar to:
-
-```text
-git version 2.56.1.windows.1
-```
-
-**Note:** You might need to restart VS Code before Git becomes accessible in its integrated terminal.
-
-## 4. Clone the repository
+## 2. Clone the repository
 
 Open the VS Code terminal and execute:
 
@@ -129,7 +46,7 @@ cd pubsearch
 
 This downloads the repository and moves the terminal into the project directory.
 
-## 5. Set up the Python environment
+## 3. Set up the Python environment
 
 The project uses a virtual environment to isolate all required Python packages and dependencies.
 
@@ -164,10 +81,6 @@ Tha last comment should point to
 ```
 ...\pubsearch\.venv\Scripts\python.exe
 ```
-
-
-
-
 The environment is now ready to use.
 
 **Important:** Always activate the virtual environment before running the project or installing additional packages.
