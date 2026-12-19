@@ -13,7 +13,7 @@ Here future features, in progress task and finished tasks will be documented
 - [ ] add sources and compare
 ## In Progress
 - [ ] collect data of person for json
-    - [ ] collect ORCID
+    - [x] collect ORCID
     - [ ] collect openalex ID
     - [ ] collect aliases
 - [ ] PIs to json
