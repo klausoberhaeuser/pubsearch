@@ -12,9 +12,16 @@ Here future features, in progress task and finished tasks will be documented
 - [ ] fail safes
 - [ ] add sources and compare
 ## In Progress
+- [ ] collect data of person for json
+    - [ ] collect ORCID
+    - [ ] collect openalex ID
+    - [ ] collect aliases
 - [ ] PIs to json
+    - [ ] construct json
 - [ ] json pub cache
+    - [ ] construct json
 - [ ] cache openalex collections to json
+    - [ ] construct json
 ## Finished
 - [x] arxiv_checker alpha version
 - [x] installation guide
