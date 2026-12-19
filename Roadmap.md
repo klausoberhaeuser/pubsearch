@@ -12,7 +12,6 @@ Here future features, in progress task and finished tasks will be documented
 - [ ] fail safes
 - [ ] add sources and compare
 ## In Progress
-- [ ] convert person pubsearch into .py
 - [ ] PIs to json
 - [ ] json pub cache
 - [ ] cache openalex collections to json
@@ -20,3 +19,4 @@ Here future features, in progress task and finished tasks will be documented
 - [x] arxiv_checker alpha version
 - [x] installation guide
 - [x] input->ouput alpha version
+- [x] convert person pubsearch into .py -> PI_collection.py
