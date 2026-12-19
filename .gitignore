@@ -12,9 +12,22 @@ __pycache__/
 # Operating system files
 .DS_Store
 Thumbs.db
-# Microsoft Excel files
+
+# Excel and CSV files
 *.xlsx
 *.xls
 *.xlsm
 *.xlsb
 *.csv
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Output files
+output/*
+!output/.gitkeep
+
+# Ipnut files
+input/*
+!input/.gitkeep
