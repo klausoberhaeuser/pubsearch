@@ -1,11 +1,501 @@
 {
-    "Albert Einstein": {
-        "institute": "Institute of Physics",
-        "aliases": ["A. Einstein"],
-        "ORCID": "0000-000X-XXXX-XXXX"
-    },
-    "Marie Curie": {
-        "institute": "Institute of Chemistry",
-        "aliases": ["M. Curie"]
-    }
+    "scientists": [
+        {
+            "name": "Erwann Bocquillon",
+            "orcid": "0000-0002-5875-1718",
+            "openalex_id": "A5089880303",
+            "alternative_names": [
+                "Bocquillon, E.",
+                "Bocquillon, Erwann",
+                "E Bocquillon",
+                "E. Bocquillon",
+                "Erwann Bocquillon"
+            ]
+        },
+        {
+            "name": "Alexander Altland",
+            "orcid": "0000-0002-2991-4805",
+            "openalex_id": "A5069681436",
+            "alternative_names": [
+                "A Altland",
+                "A. ALTLAND",
+                "A. Altland",
+                "ALEXANDER ALTLAND",
+                "Alex Altland",
+                "Alexander Altland",
+                "Altland, A.",
+                "Altland, Alexander",
+                "altland, alexander"
+            ]
+        },
+        {
+            "name": "Yoichi Ando",
+            "orcid": "0000-0002-3553-3355",
+            "openalex_id": "A5100677904",
+            "alternative_names": [
+                "Ando Yoichi",
+                "Ando, Y.",
+                "Ando, Yoichi",
+                "Y ANDO",
+                "Y Ando",
+                "Y. ANDO",
+                "Y. Ando",
+                "YOICHI ANDO",
+                "Yochi Ando",
+                "Yoichi ANDO",
+                "Yoichi Ando",
+                "Yoichi, Ando",
+                "Yuji ANDO"
+            ]
+        },
+        {
+            "name": "Dmitry A. Bagrets",
+            "orcid": "0000-0002-3985-4834",
+            "openalex_id": "A5057736969",
+            "alternative_names": [
+                "Bagrets, Dmitry",
+                "Dmitry A. Bagrets",
+                "Dmitry Bagrets"
+            ]
+        },
+        {
+            "name": "Timofey Balashov",
+            "orcid": "0000-0003-0966-7920",
+            "openalex_id": "A5011242091",
+            "alternative_names": [
+                "Balashov, T.",
+                "Balashov, Timofey",
+                "T Balashov",
+                "T. Balashov",
+                "Timofey Balashov"
+            ]
+        },
+        {
+            "name": "Rami Barends",
+            "orcid": "",
+            "openalex_id": "A5112394419",
+            "alternative_names": [
+                "Barends, R.",
+                "Barends, Rami",
+                "R Barends",
+                "R. Barends",
+                "R.. Barends",
+                "Rami Barends"
+            ]
+        },
+        {
+            "name": "Mario Berta",
+            "orcid": "0000-0002-0428-3429",
+            "openalex_id": "A5029170997",
+            "alternative_names": [
+                "Berta, Mario",
+                "Berta, Mario Andrea",
+                "M. Berta",
+                "Mario Berta"
+            ]
+        },
+        {
+            "name": "Andrea Bergschneider",
+            "orcid": "0000-0003-2059-3459",
+            "openalex_id": "A5077358806",
+            "alternative_names": [
+                "A. Bergschneider",
+                "Andrea Bergschneider",
+                "Bergschneider, Andrea"
+            ]
+        },
+        {
+            "name": "Stefan Blügel",
+            "orcid": "0000-0001-9987-4733",
+            "openalex_id": "A5042752999",
+            "alternative_names": [
+                "Bluegel",
+                "Bluegel, S.",
+                "Bluegel, Stefan",
+                "Blugel, S.",
+                "Blugel, Stefan",
+                "Blügel, Stefan",
+                "Blügel, S.",
+                "Blügel, Stefan",
+                "S Bluegel",
+                "S Blugel",
+                "S Blügel",
+                "S. BLÜGEL",
+                "S. Bluegel",
+                "S. Blugel",
+                "S. Blügel",
+                "S., Bluegel",
+                "STEFAN BLÜGEL",
+                "Stefan Bluegel",
+                "Stefan Blugel"
+            ]
+        },
+        {
+            "name": "Hendrik Bluhm",
+            "orcid": "0000-0002-5224-7254",
+            "openalex_id": "A5023543317",
+            "alternative_names": [
+                "Bluhm, Hendrik",
+                "Bluhm, Hendrik J",
+                "Bluhm, Hendrik J.",
+                "H. Bluhm",
+                "Hendrik Bluhm"
+            ]
+        },
+        {
+            "name": "Oliver Breunig",
+            "orcid": "0000-0001-8651-1757",
+            "openalex_id": "A5026419585",
+            "alternative_names": [
+                "Breunig, O.",
+                "Breunig, Oliver",
+                "O. Breunig",
+                "Oliver Breunig"
+            ]
+        },
+        {
+            "name": "Dagmar Bruß",
+            "orcid": "0000-0003-4661-2267",
+            "openalex_id": "A5083721767",
+            "alternative_names": [
+                "Bruss, D.",
+                "Bruss, Dagmar",
+                "Bruß, D.",
+                "Bruß, Dagmar",
+                "D Bruß",
+                "D. BRUß",
+                "D. Bruß",
+                "DAGMAR BRUß",
+                "Dagmar Bruss"
+            ]
+        },
+        {
+            "name": "Tommaso Calarco",
+            "orcid": "0000-0001-5364-7316",
+            "openalex_id": "A5014366026",
+            "alternative_names": [
+                "Calarco Tommaso",
+                "Calarco, T",
+                "Calarco, T.",
+                "Calarco, Tommaso",
+                "T Calarco",
+                "T. CALARCO",
+                "T. Calarco",
+                "Tommaso Calarco"
+            ]
+        },
+        {
+            "name": "Christian Dickel",
+            "orcid": "0000-0001-9242-2638",
+            "openalex_id": "A5075352475",
+            "alternative_names": [
+                "C. Dickel",
+                "Christian Dickel",
+                "DIckel, Christian",
+                "Dickel, C.",
+                "Dickel, Christian"
+            ]
+        },
+        {
+            "name": "Sebastian Diehl",
+            "orcid": "0009-0009-5631-9882",
+            "openalex_id": "A5031042601",
+            "alternative_names": [
+                "Diehl, S.",
+                "Diehl, Sebastian",
+                "S Diehl",
+                "S. Diehl",
+                "Sebastian Diehl"
+            ]
+        },
+        {
+            "name": "Rafal E. Dunin‐Borkowski",
+            "orcid": "0000-0001-8082-0647",
+            "openalex_id": "A5077999397",
+            "alternative_names": [
+                "Borkowski, R. E Dunin",
+                "Borkowski, Rafal Dunin",
+                "DUNIN-BORKOWSKI, RAFAL",
+                "Dunin Borkowski, RE",
+                "Dunin Borkowski, Rafal",
+                "Dunin-Borkowski Rafal",
+                "Dunin-Borkowski, R.",
+                "Dunin-Borkowski, R. E.",
+                "Dunin-Borkowski, R.A",
+                "Dunin-Borkowski, R.E",
+                "Dunin-Borkowski, R.E.",
+                "Dunin-Borkowski, RE",
+                "Dunin-Borkowski, Rafal",
+                "Dunin-Borkowski, Rafal E",
+                "Dunin-Borkowski, Rafal E.",
+                "Dunin-Borkowski, Rafal, E",
+                "Dunin-Borkowsky, R. E.",
+                "Dunin-Borowski, R",
+                "Dunin-borkowski Rafal",
+                "E Dunin-Borkowski, Rafal",
+                "R Dunin-Borkowski",
+                "R Dunin-Burkowski",
+                "R E Dunin-Borkovski",
+                "R E Dunin-Borkowski",
+                "R E Dunin-Borkowskit",
+                "R E Dunin-borkowski",
+                "R. DUNIN‐BORKOWSKI",
+                "R. Dunin-Borkowski",
+                "R. Dunin-Borowski",
+                "R. Dunin‐Borkowski",
+                "R. E. DUNIN‐BORKOWSKI",
+                "R. E. Dunin Borkowski",
+                "R. E. Dunin-Borkowski",
+                "R. E. Dunin-borkowski",
+                "R. E. Dunin-borkowskiba",
+                "R. E. Dunin‐Borkowski",
+                "R. E. Dunin‐borkowski",
+                "R. Edward Dunin-Borkowski",
+                "R.E Dunin-Borkowski",
+                "R.E. DUNIN‐BORKOWSKI",
+                "R.E. Dunin Borkowski",
+                "R.E. Dunin-Borkowski",
+                "R.E. Dunin‐Borkowski",
+                "R.E. Dunin–Borkowski",
+                "R. E. Dunin-Borkowski",
+                "RAFAL E. DUNIN BORKOWSKI",
+                "RE Dunin-Borkowski",
+                "Rafal Dunin Borkowski",
+                "Rafal Dunin-Borkovski",
+                "Rafal Dunin-Borkowski",
+                "Rafal Dunin-Burkowski",
+                "Rafal Dunin‐Borkowski",
+                "Rafal Dunnin-Borkowski",
+                "Rafal E Dunin Borkowski",
+                "Rafal E Dunin-Borkowski",
+                "Rafal E Dunin-borkowski",
+                "Rafal E Dunin‐Borkowski",
+                "Rafal E. Dunin Borkowski",
+                "Rafal E. Dunin-Borkowski",
+                "Rafal E. Dunin-Borowski",
+                "Rafal E. Dunin-borkowski",
+                "Rafal E. Dunin‐Borkowski",
+                "Rafal E. Dunin‑Borkowski",
+                "Rafal E. Dunin–Borkowski",
+                "Rafal E.Dunin‐Borkowski",
+                "Rafal Edward Dunin-Borkowski",
+                "Rafal Edward Dunin‐Borkowski",
+                "Rafal E. Dunin‐Borkowski",
+                "Rafal E. Dunin-Borkowski",
+                "Re Dunin-borkowski"
+            ]
+        },
+        {
+            "name": "Reinhold Egger",
+            "orcid": "0000-0001-5451-1883",
+            "openalex_id": "A5000791603",
+            "alternative_names": [
+                "Egger, R.",
+                "Egger, Reinhold",
+                "R Egger",
+                "R. E. Egger",
+                "R. EGGER",
+                "R. Egger",
+                "Reingold Egger",
+                "Reinhold Egger"
+            ]
+        },
+        {
+            "name": "Jens Eisert",
+            "orcid": "0000-0003-3033-1292",
+            "openalex_id": "A5039471780",
+            "alternative_names": [
+                "Eisert, J",
+                "Eisert, J.",
+                "Eisert, Jens",
+                "Eisert, Jens (Prof. Dr.)",
+                "J Eisert",
+                "J. EISERT",
+                "J. Eisert",
+                "JENS EISERT",
+                "Jens Eisert",
+                "Jens S. Eisert"
+            ]
+        },
+        {
+            "name": "Lena Funcke",
+            "orcid": "0000-0001-5022-9506",
+            "openalex_id": "A5008517729",
+            "alternative_names": [
+                "Funcke, L",
+                "Funcke, Lena",
+                "L. Funcke",
+                "Lena Funcke",
+                "funcke, lena"
+            ]
+        },
+        {
+            "name": "David Gross",
+            "orcid": "0000-0001-8888-3028",
+            "openalex_id": "A5153542548",
+            "alternative_names": [
+                "David Gross",
+                "Gross, David"
+            ]
+        },
+        {
+            "name": "Detlev Grützmacher",
+            "orcid": "0000-0001-6290-9672",
+            "openalex_id": "A5061020070",
+            "alternative_names": [
+                "D Grutzmacher",
+                "D Grützmacher",
+                "D. A. Grutzmacher",
+                "D. A. Grützmacher",
+                "D. GRÜTZMACHER",
+                "D. Grutzmacher",
+                "D. Grützmacher",
+                "D. Grützmacher",
+                "D. Grűtzmacher",
+                "D.A. Grutzmacher",
+                "D.A. Grützmacher",
+                "Detlef Grutzmacher",
+                "Detlev A. Gruetzmacher",
+                "Detlev Gr tzmacher",
+                "Detlev Grutzmacher",
+                "Detlev Grützmacher",
+                "Detlev Grützmacher",
+                "Grutzmacher, D.",
+                "Grützmacher, D.",
+                "Grützmacher, Detlev"
+            ]
+        },
+        {
+            "name": "Fabian Hassler",
+            "orcid": "0000-0002-8903-3903",
+            "openalex_id": "A5019359291",
+            "alternative_names": [
+                "F Hassler",
+                "F. Hassler",
+                "Fabian Hassler",
+                "Hassler, F.",
+                "Hassler, Fabian"
+            ]
+        },
+        {
+            "name": "Sebastian Hofferberth",
+            "orcid": "0000-0003-0309-9715",
+            "openalex_id": "A5030458279",
+            "alternative_names": [
+                "Dr. Sebastian Hofferberth",
+                "Hofferberth, Sebastian",
+                "S Hofferberth",
+                "S. HOFFERBERTH",
+                "S. Hofferberth",
+                "Sebastian Hofferberth"
+            ]
+        },
+        {
+            "name": "Beata E. Kardynal",
+            "orcid": "0000-0001-7425-727X",
+            "openalex_id": "A5062275336",
+            "alternative_names": [
+                "B E Kardynal",
+                "B Kardynal",
+                "B. E. Kardynal",
+                "B. E. Kardynał",
+                "B. Kardynal",
+                "B. Kardynal/",
+                "B. Kardynał",
+                "B.E. Kardynal",
+                "B.E. Kardynał",
+                "B. E. Kardynal",
+                "BE Kardynał",
+                "Beata E Kardynał",
+                "Beata E. Kardynal",
+                "Beata E. Kardynał",
+                "Beata Ewa Kardynał",
+                "Beata Kardynal",
+                "Beata Kardynał",
+                "Kardynal, B.",
+                "Kardynal, Beata",
+                "Kardynal, Beata E.",
+                "Kardynał, Beata E"
+            ]
+        },
+        {
+            "name": "Dante Marvin Kennes",
+            "orcid": "0000-0002-9838-6866",
+            "openalex_id": "A5005153531",
+            "alternative_names": [
+                "D M Kennes",
+                "D. M. Kennes",
+                "D.M. Kennes",
+                "D. M. Kennes",
+                "Dante Kennes",
+                "Dante M Kennes",
+                "Dante M. Kennes",
+                "Dante Marvin Kennes",
+                "Kennes, D. M.",
+                "Kennes, Dante",
+                "Kennes, Dante M.",
+                "Kennes, Dante Marvin"
+            ]
+        },
+        {
+            "name": "Joachim Knoch",
+            "orcid": "0000-0001-5136-9287",
+            "openalex_id": "A5040572145",
+            "alternative_names": [
+                "J Knoch",
+                "J. Knoch",
+                "Joachim Knoch",
+                "Joachim knoch",
+                "Joachim, Knoch",
+                "Knoch, J.",
+                "Knoch, Joachim",
+                "Perspectives Joachim Knoch",
+                "Prof J. Knoch"
+            ]
+        },
+        {
+            "name": "Michael Köhl",
+            "orcid": "0000-0003-4055-713X",
+            "openalex_id": "A5102800988",
+            "alternative_names": [
+                "Köhl, M.",
+                "Köhl, Michael",
+                "Köhl, Michael Karl",
+                "M Kohl",
+                "M. KOHL",
+                "M. Kohl",
+                "M. Köhl",
+                "M. KÖHL",
+                "M. Köhl",
+                "Michael Koehl",
+                "Michael Kohl",
+                "Michael Köhl",
+                "Prof Michael Köhl"
+            ]
+        },
+        {
+            "name": "Corinna Kollath",
+            "orcid": "0009-0001-3014-748X",
+            "openalex_id": "A5107439390",
+            "alternative_names": [
+                "C Kollath",
+                "C. Kollath",
+                "Corinna Kollath",
+                "Corinna Kollath Examinateur",
+                "Kollath, Corinna"
+            ]
+        },
+        {
+            "name": "",
+            "orcid": "",
+            "openalex_id": "",
+            "alternative_names": []
+        },
+        {
+            "name": "",
+            "orcid": "",
+            "openalex_id": "",
+            "alternative_names": []
+        }
+    ]
 }
