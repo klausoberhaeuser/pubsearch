@@ -486,16 +486,506 @@
             ]
         },
         {
-            "name": "",
-            "orcid": "",
-            "openalex_id": "",
-            "alternative_names": []
+            "name": "Annika Kurzmann",
+            "orcid": "0000-0001-5947-0400",
+            "openalex_id": "A5071213072",
+            "alternative_names": [
+                "A. Kurzmann",
+                "Annika Kurzmann",
+                "Kurzmann, Annika"
+            ]
         },
         {
-            "name": "",
-            "orcid": "",
-            "openalex_id": "",
-            "alternative_names": []
+            "name": "Stefan Lindén",
+            "orcid": "0000-0002-1028-9528",
+            "openalex_id": "A5048595815",
+            "alternative_names": [
+                "Linden, Stefan",
+                "S Linden",
+                "S. Linden",
+                "STEFAN LINDEN",
+                "Stefan Linden",
+                "Stefan Lindén"
+            ]
+        },
+        {
+            "name": "Kristel Michielsen",
+            "orcid": "0000-0003-1444-4262",
+            "openalex_id": "A5144069555",
+            "alternative_names": [
+                "Kristel Michielsen",
+                "Michielsen, Kristel"
+            ]
+        },
+        {
+            "name": "Markus Morgenstern",
+            "orcid": "0000-0002-3993-6880",
+            "openalex_id": "A5049794909",
+            "alternative_names": [
+                "M MORGENSTERN",
+                "M Morgenstern",
+                "M. Morgenstern",
+                "MARKUS MORGENSTERN",
+                "Markus Morgenstern",
+                "Markus. Morgenstern",
+                "Morgenstern, Markus"
+            ]
+        },
+        {
+            "name": "Felix Motzoi",
+            "orcid": "0000-0003-4756-5976",
+            "openalex_id": "A5074778039",
+            "alternative_names": [
+                "F Motzoi",
+                "F. Motzoi",
+                "Felix Motzoi",
+                "Motzoi, F.",
+                "Motzoi, Felix"
+            ]
+        },
+        {
+            "name": "Vincent Mourik",
+            "orcid": "0000-0003-1522-7403",
+            "openalex_id": "A5053412639",
+            "alternative_names": [
+                "Mourik, V.",
+                "Mourik, V. (Vincent)",
+                "Mourik, Vincent",
+                "V. Mourik",
+                "Vincent Mourik"
+            ]
+        },
+        {
+            "name": "Markus Müller",
+            "orcid": "0000-0002-2813-3097",
+            "openalex_id": "A5010526289",
+            "alternative_names": [
+                "M Müller",
+                "M. Müller",
+                "Markus Muller",
+                "Markus Müller",
+                "Müller, Markus"
+            ]
+        },
+        {
+            "name": "Silvia Pappalardi",
+            "orcid": "0000-0001-6931-8736",
+            "openalex_id": "A5070196620",
+            "alternative_names": [
+                "Pappalardi Silvia",
+                "Pappalardi, Silvia",
+                "Silvia Pappalardi"
+            ]
+        },
+        {
+            "name": "Matteo Rizzi",
+            "orcid": "0000-0002-8283-1005",
+            "openalex_id": "A5017550207",
+            "alternative_names": [
+                "M Rizzi",
+                "M. Rizzi",
+                "Matteo Rizzi",
+                "Rizzi, Matteo"
+            ]
+        },
+        {
+            "name": "Achim Rosch",
+            "orcid": "0000-0002-6586-5721",
+            "openalex_id": "A5012385096",
+            "alternative_names": [
+                "A Rosch",
+                "A. Rosch",
+                "Achim Rosch",
+                "Notker Rösch,a",
+                "Rosch, A.",
+                "Rosch, Achim"
+            ]
+        },
+        {
+            "name": "Thomas Schäpers",
+            "orcid": "0000-0001-7861-5003",
+            "openalex_id": "A5032174365",
+            "alternative_names": [
+                "Schäpers, T.",
+                "Schäpers, Th.",
+                "Schäpers, Thomas",
+                "T Schäpers",
+                "T. Schapers",
+                "T. Schäpers",
+                "TH. SCHÄPERS",
+                "Th Sch pers",
+                "Th Schäpers",
+                "Th. SCHÄPERS",
+                "Th. Schapers",
+                "Th. Schäpers",
+                "Th. Schäpers",
+                "Thomas Schapers",
+                "Thomas Schäpers",
+                "Thomas Schäpers"
+            ]
+        },
+        {
+            "name": "Lars R. Schreiber",
+            "orcid": "0000-0003-0904-9612",
+            "openalex_id": "A5084314813",
+            "alternative_names": [
+                "L. R. Schreiber",
+                "L. Schreiber",
+                "L.R. Schreiber",
+                "Lars R Schreiber",
+                "Lars R. Schreiber",
+                "Lars Rainer Schreiber",
+                "Lars Schreiber",
+                "Lars, Schreiber",
+                "Schreiber, L.",
+                "Schreiber, L. R.",
+                "Schreiber, L.R.",
+                "Schreiber, Lars",
+                "Schreiber, Lars R.",
+                "Schreiber, Lars Reiner"
+            ]
+        },
+        {
+            "name": "Peter Schüffelgen",
+            "orcid": "0000-0001-7977-7848",
+            "openalex_id": "A5045998160",
+            "alternative_names": [
+                "P Schüffelgen",
+                "P. Schüffelgen",
+                "Peter Schuffelgen",
+                "Peter Schüffelgen",
+                "Peter Schüffelgen",
+                "Schuffelgen, Peter",
+                "Schüffelgen, Peter"
+            ]
+        },
+        {
+            "name": "Christine Silberhorn",
+            "orcid": "0000-0002-2349-5443",
+            "openalex_id": "A5036934564",
+            "alternative_names": [
+                "C Silberhorn",
+                "C. Silberhorn",
+                "CH. SILBERHORN",
+                "CHRISTINE SILBERHORN",
+                "Ch Silberhorn",
+                "Ch. Silberhorn",
+                "Christine Silberhorn",
+                "Hristine Silberhorn",
+                "Silberhorn, C.",
+                "Silberhorn, Christine"
+            ]
+        },
+        {
+            "name": "Christoph Stampfer",
+            "orcid": "0000-0002-4958-7362",
+            "openalex_id": "A5001060363",
+            "alternative_names": [
+                "C STAMPFER",
+                "C Stampfer",
+                "C. STAMPFER",
+                "C. Stampfer",
+                "Christoph Stampfer",
+                "Stampfer Christoph",
+                "Stampfer, C.",
+                "Stampfer, Christoph"
+            ]
+        },
+        {
+            "name": "Simon Stellmer",
+            "orcid": "0000-0001-6538-3557",
+            "openalex_id": "A5006532975",
+            "alternative_names": [
+                "S Stellmer",
+                "S. Stellmer",
+                "S.P. Stellmer",
+                "Simon Stellmer",
+                "Stellmer, S.",
+                "Stellmer, Simon"
+            ]
+        },
+        {
+            "name": "Frank Stefan Tautz",
+            "orcid": "0000-0003-3583-2379",
+            "openalex_id": "A5074932569",
+            "alternative_names": [
+                "F S Tautz",
+                "F Stefan Tautz",
+                "F. S. Tautz",
+                "F. Stefan Tautz",
+                "F.S Tautz",
+                "F.S. Tautz",
+                "F. S. Tautz",
+                "Frank Stefan Stefan Tautz",
+                "Frank Stefan Tautz",
+                "Frank Tautz",
+                "FrankStefan Tautz",
+                "S. Tautz",
+                "Stefan Tautz",
+                "Tautz, F. S.",
+                "Tautz, F. Stefan",
+                "Tautz, F.S.",
+                "Tautz, Frank Stefan"
+            ]
+        },
+        {
+            "name": "Simon Trebst",
+            "orcid": "0000-0002-1479-9736",
+            "openalex_id": "A5085293801",
+            "alternative_names": [
+                "S Trebst",
+                "S. Trebst",
+                "SIMON TREBST",
+                "Simon Trebst",
+                "Trebst, S.",
+                "Trebst, Simon"
+            ]
+        },
+        {
+            "name": "Xhek Turkeshi",
+            "orcid": "0000-0003-1093-3771",
+            "openalex_id": "A5090862998",
+            "alternative_names": [
+                "Turkeshi, Xhek",
+                "X. Turkeshi",
+                "Xhek Turkeshi"
+            ]
+        },
+        {
+            "name": "Silvia Viola Kusminskiy",
+            "orcid": "0000-0002-6373-7478",
+            "openalex_id": "A5027853996",
+            "alternative_names": [
+                "Kusminskiy, S,",
+                "Kusminskiy, S. Viola",
+                "Kusminskiy, Silvia Viola",
+                "S Viola",
+                "S Viola Kusminskiy",
+                "S. Viola",
+                "S. Viola Kusminskiy",
+                "Silvia Kusminskiy",
+                "Silvia V. Kusminskiy",
+                "Silvia Viola Kusminskiy",
+                "Silvia Viola-Kusminskiy",
+                "Viola Kusminskiy, Silvia",
+                "Viola-Kusminskiy, S.",
+                "Viola-Kusminskiy, Silvia"
+            ]
+        },
+        {
+            "name": "Daqing Wang",
+            "orcid": "0000-0002-7134-3065",
+            "openalex_id": "A5067885487",
+            "alternative_names": [
+                "D Wang",
+                "D X Wang",
+                "D. Wang",
+                "D. Wang,",
+                "D., Wang",
+                "DANXING WANG",
+                "Da Wang",
+                "Dan-Xin Wang",
+                "Danny Ling Wang",
+                "Danxin WANG",
+                "Danxin Wang",
+                "Daowen Wang",
+                "Daqing WANG",
+                "Daqing Wang",
+                "Deyun Wang"
+            ]
+        },
+        {
+            "name": "Martin Weitz",
+            "orcid": "0000-0002-4236-318X",
+            "openalex_id": "A5034559507",
+            "alternative_names": [
+                "M Weitz",
+                "M. WEITZ",
+                "M. Weitz",
+                "Martin Weitz",
+                "Weitz, Martin"
+            ]
+        },
+        {
+            "name": "Frank K. Wilhelm",
+            "orcid": "0000-0003-1034-8476",
+            "openalex_id": "A5013227303",
+            "alternative_names": [
+                "F K Wilhelm",
+                "F. K. Wilhelm",
+                "F. K. Wilhelm A",
+                "F. Wilhelm",
+                "F.G. Wilhelm",
+                "F.K Wilhelm",
+                "F.K. Wilhelm",
+                "F. K. Wilhelm",
+                "Frank K Wilhelm",
+                "Frank K. Wilhelm",
+                "Frank K. Wilhelm-Mauch",
+                "Frank Wilhelm",
+                "Frank Wilhelm Andrei",
+                "Frank Wilhelm-Mauch",
+                "Prof Frank Wilhelm",
+                "Wilhelm, F. K.",
+                "Wilhelm, F.G.",
+                "Wilhelm, F.K.",
+                "Wilhelm, Frank",
+                "Wilhelm, Frank K.",
+                "Wilhelm-Mauch, Frank"
+            ]
+        },
+        {
+            "name": "Christof Wunderlich",
+            "orcid": "0009-0000-8224-089X",
+            "openalex_id": "A5109645862",
+            "alternative_names": [
+                "C. Wunderlich",
+                "Ch. Wunderlich",
+                "Chr. Wunderlich",
+                "Christof Wunderlich",
+                "Wunderlich, C.",
+                "Wunderlich, Christof"
+            ]
+        },
+        {
+            "name": "Johann Kroha",
+            "orcid": "0000-0002-3340-9166",
+            "openalex_id": "A5082203004",
+            "alternative_names": [
+                "H. Kroha",
+                "Hans Kroha",
+                "J Kroha",
+                "J. Kroha",
+                "Johan Kroha",
+                "Johann Kroha",
+                "Kroha, J.",
+                "Kroha, Johann"
+            ]
+        },
+        {
+            "name": "Arne Ludwig",
+            "orcid": "0000-0002-2871-7789",
+            "openalex_id": "A5014155007",
+            "alternative_names": [
+                "A Ludwig",
+                "A. A. Ludwig",
+                "A. Ludwig",
+                "Arne Ludwig",
+                "Arne, Ludwig",
+                "Ludwig Arne",
+                "Ludwig, A.",
+                "Ludwig, A. (A.)",
+                "Ludwig, Arne"
+            ]
+        },
+        {
+            "name": "Felix Lüpke",
+            "orcid": "0000-0002-6430-9627",
+            "openalex_id": "A5042059463",
+            "alternative_names": [
+                "F Lüpke",
+                "F. Lüpke",
+                "Felix Lüpke",
+                "Lüpke, Felix"
+            ]
+        },
+        {
+            "name": "Gregor Mußler",
+            "orcid": "0000-0001-7230-0756",
+            "openalex_id": "A5025840578",
+            "alternative_names": [
+                "G Mussler",
+                "G. Mussler",
+                "Gregor Mussler",
+                "Gregor Mußler",
+                "Mussler, G",
+                "Mussler, G.",
+                "Mussler, Gregor",
+                "Mußler, Gregor"
+            ]
+        },
+        {
+            "name": "Alexander Pawlis",
+            "orcid": "0000-0002-3394-0707",
+            "openalex_id": "A5103034838",
+            "alternative_names": [
+                "A Pawlis",
+                "A. Pawlis",
+                "Alexander Pawlis",
+                "Pawlis, Alexander"
+            ]
+        },
+        {
+            "name": "Markus Schmitt",
+            "orcid": "0000-0002-7827-6694",
+            "openalex_id": "A5084556972",
+            "alternative_names": [
+                "M Schmitt",
+                "M. Schmitt",
+                "MARKUS SCHMITT",
+                "Marcus Schmitt",
+                "Markus Schmitt",
+                "Schmitt, Markus"
+            ]
+        },
+        {
+            "name": "Tobias Stollenwerk",
+            "orcid": "0000-0001-5445-8082",
+            "openalex_id": "A5090753886",
+            "alternative_names": [
+                "STOLLENWERK, Tobias",
+                "Stollenwerk, Tobias",
+                "T. Stollenwerk",
+                "Tobias Stollenwerk"
+            ]
+        },
+        {
+            "name": "Alexey A. Taskin",
+            "orcid": "0000-0002-2731-761X",
+            "openalex_id": "A5072731485",
+            "alternative_names": [
+                "A A Taskin",
+                "A. A. Taskin",
+                "A.A. Taskin",
+                "A. A. Taskin",
+                "Alexey A Taskin",
+                "Alexey A. Taskin",
+                "Alexey Taskin",
+                "Taskin, A. A.",
+                "Taskin, Alexey",
+                "Taskin, Alexey A."
+            ]
+        },
+        {
+            "name": "Andreas Winter",
+            "orcid": "0000-0001-6344-4870",
+            "openalex_id": "A5010503984",
+            "alternative_names": [
+                "A. WINTER",
+                "A. Winter",
+                "A.J. Winter",
+                "ANDREAS WINTER",
+                "Andreas J. Winter",
+                "Andreas Winter",
+                "Andreas, Winter",
+                "Winter Andreas",
+                "Winter, Andreas"
+            ]
+        },
+        {
+            "name": "Jeremy Witzens",
+            "orcid": "0000-0002-2896-7243",
+            "openalex_id": "A5038060991",
+            "alternative_names": [
+                "J Witzens",
+                "J. Witzens",
+                "Jeremy Witzens",
+                "WITZENS, JEREMY",
+                "WItzens, Jeremy",
+                "Witzens",
+                "Witzens, J.",
+                "Witzens, Jeremy"
+            ]
         }
     ]
 }
