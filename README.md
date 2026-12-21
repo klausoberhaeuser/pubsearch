@@ -1,10 +1,8 @@
 # Mode of Operation
 
-Currently, the code is run locally in Jupyter notebooks using a Python kernel within the Julia environment. The `.ipynb` notebook can be downloaded and executed in a similar environment.
+The basic functions that lived in a Jupyter notebook are migrated into a .py. The notebook can be found in /notebooks
 
-Over the coming days and weeks, the project will gradually transition towards standalone Python scripts (`.py` files).
-
-The project uses a dedicated Python virtual environment to ensure compatibility and isolate dependencies from other Python installations on the user's computer.
+The project uses a dedicated Python virtual environment to ensure compatibility and isolate dependencies from other Python installations on the user's computer. The functions at the moment are standalone python scripts and will be integrated into an interconnected python script in the future.
 
 # Overview
 
