@@ -1,6 +1,6 @@
 from scientists_registry import select_scientist
 
-selected = select_scientist("Xhek")
+selected = select_scientist("Markus")
 
 if selected:
     print("\nSelected scientist:")
