@@ -24,6 +24,8 @@ The cost depends on the type of API request. For example, a search request costs
 
 See the [OpenAlex authentication documentation](https://help.openalex.org/api/authentication/) for details.
 
+To use the API key you simply rename `.env.example` to `.env` and include your key after the equal sign.  
+
 # Getting Started (WIP)
 ## 1. Installation
 For a detailed installation guide please read [INSTALLATION_GUIDE](INSTALLATION_GUIDE.md). 
