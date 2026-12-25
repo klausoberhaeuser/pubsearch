@@ -31,3 +31,7 @@ output/*
 # Ipnut files
 input/*
 !input/.gitkeep
+# Environment variables
+.env
+.env.*
+!.env.example
