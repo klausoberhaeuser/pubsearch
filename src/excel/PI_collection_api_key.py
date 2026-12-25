@@ -8,24 +8,6 @@ from dotenv import load_dotenv
 
 
 # =====================================================
-# LOAD ENVIRONMENT VARIABLES
-# =====================================================
-
-# Get project root (adjusted to your current folder structure)
-REPO_ROOT = Path(__file__).resolve().parents[2]
-
-load_dotenv(REPO_ROOT / ".env")
-
-OPENALEX_API_KEY = os.getenv("OPENALEX_API_KEY")
-
-if not OPENALEX_API_KEY:
-    raise RuntimeError(
-        "OPENALEX_API_KEY not found. "
-        "Please configure your .env file."
-    )
-
-
-# =====================================================
 # PATH CONFIGURATION
 # =====================================================
 
