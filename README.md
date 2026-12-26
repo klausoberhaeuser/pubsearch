@@ -1,14 +1,8 @@
-# Mode of Operation
-
-The basic functions that lived in a Jupyter notebook are migrated into a .py. The notebook can be found in /notebooks
-
-The project uses a dedicated Python virtual environment to ensure compatibility and isolate dependencies from other Python installations on the user's computer. The functions at the moment are standalone python scripts and will be integrated into an interconnected python script in the future.
-
 # Overview
 
 Tested Python versions: 3.14.x
 
-Pubsearch uses the [OpenAlex API](https://openalex.org/) to retrieve publication records of specific researchers and to search for arXiv papers. It can also check whether an arXiv preprint has subsequently been published in a journal.
+The Pubsearch repository is a collection of functions to automate the management of the publication database of the excellence cluster ML4Q. `PI_collection.py` and `arxiv_checker.py` uses the [OpenAlex API](https://openalex.org/) to retrieve publication records of specific researchers and to search for arXiv papers to check whether an arXiv preprint has been published in a journal. `arxiv_checker.py` expects a excel sheet in /input and will produce a excel in /output. For future changes and planned features see [Roadmap](Roadmap.md).
 
 ### OpenAlex API
 
