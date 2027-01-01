@@ -10,9 +10,9 @@ Here future features, in progress task and finished tasks will be documented
 - [ ] fail safes
 - [ ] add sources and compare
 ## In Progress
-- [ ] search function in json (from difflib import get_close_matches)
-    - [ ] select from scientists.json
 - [ ] excel <-> json conversion
+    - [ ] fail safe for when sheet header do not match
+        - [ ] recognize DOI/Arxiv ID from urls    
 - [ ] json pub cache
     - [ ] construct json
 - [ ] cache openalex collections to json
@@ -29,5 +29,8 @@ Here future features, in progress task and finished tasks will be documented
     - [x] collect aliases
 - [x] PIs to json
     - [x] construct json
+- [x] search function in json (from difflib import get_close_matches)
+    - [x] select from scientists.json
+    - [x] list scientist.json
 ## Abandoned
 - [ ] arxiv crawler: data unreliable, no method of identifying persons
