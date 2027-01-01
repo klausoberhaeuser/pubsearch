@@ -90,3 +90,8 @@ git pull
 This retrieves the latest changes from GitHub.
 
 **Note:** Avoid modifying tracked project files directly unless you intend to contribute changes. Keep personal configuration and API keys separate from the shared repository.
+
+# Functions
+
+## Search
+The `Scientist_Search.py` in [/src](/pubsearch/src/) has two main functions: First it can list all scientists registered as PIs and lets you choose one of them and will display their Name, ORCID ID and OpenAlex ID. Second it lets you search for one PI by their firstname, surename or alterantive names such as initials. To run the script you open `Scientist_Search.py` in VSCode and run it. The script is interactive and will ask you for inputs.
