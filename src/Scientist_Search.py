@@ -10,7 +10,7 @@ print("This is the search script for all registered scientists.")
 activate_search = input("Continue? (Y/n): ").strip().upper()
 
 if activate_search != "Y":
-    print("Search was exited.")
+    print("Search cancelled.")
     sys.exit()
 
 
@@ -36,7 +36,7 @@ def select_mode():
         return "search"
 
     elif mode == "0":
-        print("Goodbye!")
+        print("Search cancelled.")
         sys.exit()
 
     else:
